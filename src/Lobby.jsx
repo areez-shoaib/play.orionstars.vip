@@ -3,6 +3,7 @@ import './lobby.css';
 import catalog from './gameCatalog.json';
 import GamePlayer from './GamePlayer';
 import GameLoading from './GameLoading';
+import { GamePreview } from './GameShell';
 
 const slides = ['Lucky Night Out', 'Lucky Stars', "Aladdin's Treasure", 'Super Wheels', 'Rich Piggies'];
 
@@ -19,7 +20,7 @@ export default function Lobby({ account, onLogout }) {
   function toggleFavorite(name) { setFavorites(items => items.includes(name) ? items.filter(item => item !== name) : [...items, name]); }
   if (loadingGame) return <GameLoading game={loadingGame} onBack={() => setLoadingGame(null)} onReady={() => { setActiveGame(loadingGame); setLoadingGame(null); }}/>;
   if (activeGame && [2284,2265].includes(activeGame.id)) return <GamePlayer game={activeGame} onBack={() => setActiveGame(null)}/>;
-  if (activeGame) return <main className="game-unavailable" style={{backgroundImage: 'linear-gradient(#0009,#000c),url(' + (activeGame.loadingImage || '/assets/games/' + activeGame.id + '.png') + ')'}}><section><img src={activeGame.image} alt=""/><h1>{activeGame.name}</h1><p>Game preview loaded. Gameplay is coming soon.</p><button onClick={() => setActiveGame(null)}>Back to lobby</button></section></main>;
+  if (activeGame) return <GamePreview key={activeGame.id} game={activeGame} onBack={() => setActiveGame(null)}/>;
   return <div className="stars-lobby">
     <header className="stars-header"><div className="stars-header-inner"><a href="./" className="stars-wordmark"><img src="/assets/orion/logo.png" alt="ORION STARS"/></a><div className="stars-account"><button className="credit-button" onClick={() => setNotice('Your demo credit balance is 0.00.')}>₹ getCredit</button><div><span className="account-id">Welcome,ID:{account}⌄</span><small>Credit: 0.00</small></div><button className="logout-button" onClick={onLogout}>login out</button></div></div></header>
     <main className="stars-content">
