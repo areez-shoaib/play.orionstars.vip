@@ -1,0 +1,625 @@
+[
+  {
+    "id": 2284,
+    "name": "Dark Castle",
+    "category": "REELS",
+    "image": "/assets/orion/2284.png",
+    "badge": "new"
+  },
+  {
+    "id": 2265,
+    "name": "Bingo Night",
+    "category": "REELS",
+    "image": "/assets/orion/2265.png",
+    "badge": "new"
+  },
+  {
+    "id": 2285,
+    "name": "Night Party 777",
+    "category": "REELS",
+    "image": "/assets/orion/2285.png",
+    "badge": "new"
+  },
+  {
+    "id": 2223,
+    "name": "Rio Carnival",
+    "category": "REELS",
+    "image": "/assets/orion/2223.png",
+    "badge": "new"
+  },
+  {
+    "id": 2206,
+    "name": "Double Diamond",
+    "category": "REELS",
+    "image": "/assets/orion/2206.png",
+    "badge": "new"
+  },
+  {
+    "id": 2174,
+    "name": "Super Wheels",
+    "category": "REELS",
+    "image": "/assets/orion/2174.png",
+    "badge": "new"
+  },
+  {
+    "id": 2164,
+    "name": "Fox & Diamond",
+    "category": "REELS",
+    "image": "/assets/orion/2164.png",
+    "badge": "new"
+  },
+  {
+    "id": 2205,
+    "name": "Future Fortune",
+    "category": "REELS",
+    "image": "/assets/orion/2205.png",
+    "badge": "new"
+  },
+  {
+    "id": 2204,
+    "name": "Gold Of Luck",
+    "category": "REELS",
+    "image": "/assets/orion/2204.png",
+    "badge": "new"
+  },
+  {
+    "id": 2178,
+    "name": "Golden Dynasty",
+    "category": "REELS",
+    "image": "/assets/orion/2178.png",
+    "badge": "new"
+  },
+  {
+    "id": 2777,
+    "name": "Rich Piggies",
+    "category": "REELS",
+    "image": "/assets/orion/2777.png",
+    "badge": "new"
+  },
+  {
+    "id": 2133,
+    "name": "Double Wheels",
+    "category": "REELS",
+    "image": "/assets/orion/2133.png",
+    "badge": "new"
+  },
+  {
+    "id": 2266,
+    "name": "Lucky Stars",
+    "category": "REELS",
+    "image": "/assets/orion/2266.png",
+    "badge": "new"
+  },
+  {
+    "id": 2163,
+    "name": "Lucky Duck Loot",
+    "category": "REELS",
+    "image": "/assets/orion/2163.png",
+    "badge": "new"
+  },
+  {
+    "id": 2104,
+    "name": "Fortune Piggy Bank",
+    "category": "REELS",
+    "image": "/assets/orion/2104.png",
+    "badge": "new"
+  },
+  {
+    "id": 2121,
+    "name": "Big Angler",
+    "category": "REELS",
+    "image": "/assets/orion/2121.png",
+    "badge": "new"
+  },
+  {
+    "id": 2112,
+    "name": "Hot Chili 7s",
+    "category": "REELS",
+    "image": "/assets/orion/2112.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2198,
+    "name": "Santa's Riches",
+    "category": "REELS",
+    "image": "/assets/orion/2198.png",
+    "badge": "new"
+  },
+  {
+    "id": 2196,
+    "name": "Aladdin's Treasure",
+    "category": "REELS",
+    "image": "/assets/orion/2196.png",
+    "badge": "new"
+  },
+  {
+    "id": 2197,
+    "name": "Gold Mine Mania",
+    "category": "REELS",
+    "image": "/assets/orion/2197.png",
+    "badge": "new"
+  },
+  {
+    "id": 2002,
+    "name": "GOLDEN DRAGON",
+    "category": "FISHING",
+    "image": "/assets/orion/2002.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2162,
+    "name": "Treasure Cats",
+    "category": "REELS",
+    "image": "/assets/orion/2162.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2213,
+    "name": "Lucky Night Out",
+    "category": "REELS",
+    "image": "/assets/orion/2213.png",
+    "badge": "new"
+  },
+  {
+    "id": 2075,
+    "name": "Little Devils",
+    "category": "FISHING",
+    "image": "/assets/orion/2075.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2070,
+    "name": "Mummy’s Gold",
+    "category": "FISHING",
+    "image": "/assets/orion/2070.png",
+    "badge": "new"
+  },
+  {
+    "id": 2042,
+    "name": "dragon slayer",
+    "category": "FISHING",
+    "image": "/assets/orion/2042.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2114,
+    "name": "Crash Extreme",
+    "category": "OTHER",
+    "image": "/assets/orion/2114.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2004,
+    "name": "OCEAN KING STRIKE",
+    "category": "FISHING",
+    "image": "/assets/orion/2004.png",
+    "badge": null
+  },
+  {
+    "id": 2005,
+    "name": "KIRIN STRIKE",
+    "category": "FISHING",
+    "image": "/assets/orion/2005.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2012,
+    "name": "KRAKEN STRIKE",
+    "category": "FISHING",
+    "image": "/assets/orion/2012.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2019,
+    "name": "DOOMS DAY",
+    "category": "OTHER",
+    "image": "/assets/orion/2019.png",
+    "badge": null
+  },
+  {
+    "id": 2021,
+    "name": "TIGER STRIKE",
+    "category": "FISHING",
+    "image": "/assets/orion/2021.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2022,
+    "name": "PHOENIX STRIKE",
+    "category": "FISHING",
+    "image": "/assets/orion/2022.png",
+    "badge": null
+  },
+  {
+    "id": 2023,
+    "name": "Octopus King's Revenge",
+    "category": "FISHING",
+    "image": "/assets/orion/2023.png",
+    "badge": null
+  },
+  {
+    "id": 2024,
+    "name": "BUFFALO STRIKE",
+    "category": "FISHING",
+    "image": "/assets/orion/2024.png",
+    "badge": null
+  },
+  {
+    "id": 2025,
+    "name": "TIGER WARRIOR",
+    "category": "FISHING",
+    "image": "/assets/orion/2025.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2585,
+    "name": "HOUSE OF BLACKJACK",
+    "category": "OTHER",
+    "image": "/assets/orion/2585.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2028,
+    "name": "MEGALODON STRIKE",
+    "category": "FISHING",
+    "image": "/assets/orion/2028.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2047,
+    "name": "Serpent Slayer",
+    "category": "FISHING",
+    "image": "/assets/orion/2047.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2029,
+    "name": "ROCKIN BONES",
+    "category": "FISHING",
+    "image": "/assets/orion/2029.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2039,
+    "name": "RAGING KONG",
+    "category": "FISHING",
+    "image": "/assets/orion/2039.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2505,
+    "name": "FORTUNE GODS",
+    "category": "REELS",
+    "image": "/assets/orion/2505.png",
+    "badge": "new"
+  },
+  {
+    "id": 2527,
+    "name": "WHERE'S SANTA",
+    "category": "REELS",
+    "image": "/assets/orion/2527.png",
+    "badge": null
+  },
+  {
+    "id": 2526,
+    "name": "HOLIDAY PARTY",
+    "category": "REELS",
+    "image": "/assets/orion/2526.png",
+    "badge": null
+  },
+  {
+    "id": 2513,
+    "name": "CLASSIC 777",
+    "category": "REELS",
+    "image": "/assets/orion/2513.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2506,
+    "name": "LUCKY DUCK",
+    "category": "REELS",
+    "image": "/assets/orion/2506.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2525,
+    "name": "FRUIT FRENZY",
+    "category": "REELS",
+    "image": "/assets/orion/2525.png",
+    "badge": null
+  },
+  {
+    "id": 2524,
+    "name": "WILD JOKERS",
+    "category": "REELS",
+    "image": "/assets/orion/2524.png",
+    "badge": null
+  },
+  {
+    "id": 2511,
+    "name": "PRESIDENT 45",
+    "category": "REELS",
+    "image": "/assets/orion/2511.png",
+    "badge": null
+  },
+  {
+    "id": 2518,
+    "name": "GHOSTS N GOBLINS",
+    "category": "REELS",
+    "image": "/assets/orion/2518.png",
+    "badge": null
+  },
+  {
+    "id": 2523,
+    "name": "SAFARI RIDE",
+    "category": "REELS",
+    "image": "/assets/orion/2523.png",
+    "badge": null
+  },
+  {
+    "id": 2519,
+    "name": "GEMSTONE GALORE",
+    "category": "REELS",
+    "image": "/assets/orion/2519.png",
+    "badge": null
+  },
+  {
+    "id": 2504,
+    "name": "ST.PATRICK'S GOLD",
+    "category": "REELS",
+    "image": "/assets/orion/2504.png",
+    "badge": "new"
+  },
+  {
+    "id": 2502,
+    "name": "CRAZY BIRDS",
+    "category": "REELS",
+    "image": "/assets/orion/2502.png",
+    "badge": null
+  },
+  {
+    "id": 2512,
+    "name": "SIZZLING 7`S",
+    "category": "REELS",
+    "image": "/assets/orion/2512.png",
+    "badge": null
+  },
+  {
+    "id": 2510,
+    "name": "CHINESE NEW YEAR",
+    "category": "REELS",
+    "image": "/assets/orion/2510.png",
+    "badge": null
+  },
+  {
+    "id": 2576,
+    "name": "ROMAN EMPIRE",
+    "category": "REELS",
+    "image": "/assets/orion/2576.png",
+    "badge": "new"
+  },
+  {
+    "id": 2675,
+    "name": "monopoly",
+    "category": "REELS",
+    "image": "/assets/orion/2675.png",
+    "badge": null
+  },
+  {
+    "id": 2582,
+    "name": "PRINCE OF PERSIA",
+    "category": "REELS",
+    "image": "/assets/orion/2582.png",
+    "badge": "new"
+  },
+  {
+    "id": 2517,
+    "name": "SIRIUS STARS",
+    "category": "REELS",
+    "image": "/assets/orion/2517.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2521,
+    "name": "PIRATES",
+    "category": "REELS",
+    "image": "/assets/orion/2521.png",
+    "badge": null
+  },
+  {
+    "id": 2501,
+    "name": "THRONE ZEUS",
+    "category": "REELS",
+    "image": "/assets/orion/2501.png",
+    "badge": null
+  },
+  {
+    "id": 2522,
+    "name": "Diamonds And Riches",
+    "category": "REELS",
+    "image": "/assets/orion/2522.png",
+    "badge": null
+  },
+  {
+    "id": 2528,
+    "name": "ROYAL  POKER",
+    "category": "OTHER",
+    "image": "/assets/orion/2528.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2520,
+    "name": "GEAUX ROYALE",
+    "category": "LINKS",
+    "image": "/assets/orion/2520.png",
+    "badge": null
+  },
+  {
+    "id": 2529,
+    "name": "BEAST HUNTER",
+    "category": "REELS",
+    "image": "/assets/orion/2529.png",
+    "badge": "new"
+  },
+  {
+    "id": 2530,
+    "name": "DRAGON TREASURE",
+    "category": "LINKS",
+    "image": "/assets/orion/2530.png",
+    "badge": "new"
+  },
+  {
+    "id": 2531,
+    "name": "MERRY CHRISTMAS",
+    "category": "LINKS",
+    "image": "/assets/orion/2531.png",
+    "badge": "new"
+  },
+  {
+    "id": 2532,
+    "name": "SQUID GAMES",
+    "category": "LINKS",
+    "image": "/assets/orion/2532.png",
+    "badge": "new"
+  },
+  {
+    "id": 2533,
+    "name": "EASTER BUNNIES",
+    "category": "LINKS",
+    "image": "/assets/orion/2533.png",
+    "badge": "new"
+  },
+  {
+    "id": 2514,
+    "name": "SUPER KENO",
+    "category": "OTHER",
+    "image": "/assets/orion/2514.png",
+    "badge": null
+  },
+  {
+    "id": 2606,
+    "name": "MEXICANA LOTERIA",
+    "category": "REELS",
+    "image": "/assets/orion/2606.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2567,
+    "name": "RETRO REELS",
+    "category": "REELS",
+    "image": "/assets/orion/2567.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2536,
+    "name": "BUFFALO 777",
+    "category": "REELS",
+    "image": "/assets/orion/2536.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2539,
+    "name": "JACK-O-LANTERN",
+    "category": "REELS",
+    "image": "/assets/orion/2539.png",
+    "badge": null
+  },
+  {
+    "id": 2607,
+    "name": "GOLD 777",
+    "category": "REELS",
+    "image": "/assets/orion/2607.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2608,
+    "name": "X-MAS GIFT",
+    "category": "REELS",
+    "image": "/assets/orion/2608.png",
+    "badge": null
+  },
+  {
+    "id": 2597,
+    "name": "MEGA KENO",
+    "category": "OTHER",
+    "image": "/assets/orion/2597.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2634,
+    "name": "World Cup Gold",
+    "category": "REELS",
+    "image": "/assets/orion/2634.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2630,
+    "name": "Zombie apocalypse",
+    "category": "REELS",
+    "image": "/assets/orion/2630.png",
+    "badge": "hot"
+  },
+  {
+    "id": 2635,
+    "name": "ROULETTE",
+    "category": "OTHER",
+    "image": "/assets/orion/2635.png",
+    "badge": "new"
+  },
+  {
+    "id": 2696,
+    "name": "North Board",
+    "category": "LINKS",
+    "image": "/assets/orion/2696.png",
+    "badge": "new"
+  },
+  {
+    "id": 2698,
+    "name": "Life Of Wealth",
+    "category": "REELS",
+    "image": "/assets/orion/2698.png",
+    "badge": "new"
+  },
+  {
+    "id": 2673,
+    "name": "Diamond Crush",
+    "category": "REELS",
+    "image": "/assets/orion/2673.png",
+    "badge": "new"
+  },
+  {
+    "id": 2106,
+    "name": "Blazing Bull",
+    "category": "REELS",
+    "image": "/assets/orion/2106.png",
+    "badge": "new"
+  },
+  {
+    "id": 2062,
+    "name": "Wolf Strike",
+    "category": "FISHING",
+    "image": "/assets/orion/2062.png",
+    "badge": "new"
+  },
+  {
+    "id": 2060,
+    "name": "King Of Leopard",
+    "category": "FISHING",
+    "image": "/assets/orion/2060.png",
+    "badge": "new"
+  },
+  {
+    "id": 2069,
+    "name": "Piggy Bank Explosion",
+    "category": "FISHING",
+    "image": "/assets/orion/2069.png",
+    "badge": "new"
+  },
+  {
+    "id": 2568,
+    "name": "TAI CHI DRAGON",
+    "category": "LINKS",
+    "image": "/assets/orion/2568.png",
+    "badge": "new"
+  }
+]
